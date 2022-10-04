@@ -4,8 +4,8 @@ Para inicializar el paquete usamos `.InitRxToolkit()`, que encontraremos en el n
 public static MauiApp CreateMauiApp()
 {
 	var builder = MauiApp.CreateBuilder()
-						 .UseMauiApp<App>()
-						 .InitRxToolkit();
+			     .UseMauiApp<App>()
+			     .InitRxToolkit();
 	...
 
 	return builder.Build();
