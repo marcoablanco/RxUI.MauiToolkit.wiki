@@ -1,4 +1,4 @@
-## LogService
+# LogService
 Para que nos lleguen las analíticas a AppCenter, debemos indicarles las keys de la app en `AppCenter`. Este proceso se hace comunmente en el `OnStart()` de `App.xaml.cs`. Para ello, resolvemos `ILogService` en el constructor:
 
 ```csharp
@@ -25,7 +25,7 @@ protected override void OnStart()
 
 Como ya se ha comentado, el servicio de log ya configura los target `Debug` y `Console`, pero puede añadir otros mediante los NuGets de `Microsoft.Extensions.Logging`
 
-## LoadingService
+# LoadingService
 
 El servicio de loading está diseñado para gestionar las tareas de forma independiente en cada ViewModel. Se recomienda resolver el servicio bajo la categoría del ViewModel tanto en la View, como en el ViewModel. Constructores de ejemplo:
 
